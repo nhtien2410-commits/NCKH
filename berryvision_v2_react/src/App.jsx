@@ -49,7 +49,7 @@ export default function App() {
       confidence: '98.2%',
       diseaseType: 'Cháy Bìa Lá (Leaf Scorch / Phomopsis)',
       severity: 'Báo Động Cấp 3',
-      action: 'Tỉa bỏ bớt các phần rìa lá bị hoại tử; phun hoạt chất Propiconazole liều nhẹ kết hợp bổ sung Kali để tăng sức dày vách tế bào.',
+      action: 'Tỉa bỏ bớt các phần rìa lá bị hoại tử; phun hoạt chất Propiconazole liều nhẹ kết hợp bổ sung Kali để tăng độ dày vách tế bào.',
       spots: [
         { id: 1, label: 'chay_la', conf: '98.6%', bbox: '[80, 150, 280, 320]', norm: 'X: 0.22, Y: 0.35' },
         { id: 2, label: 'chay_la', conf: '97.9%', bbox: '[350, 280, 520, 440]', norm: 'X: 0.68, Y: 0.61' },
@@ -68,7 +68,7 @@ export default function App() {
       confidence: '95.3%',
       diseaseType: 'Thiếu Vi Lượng Sắt & Magie (Chlorosis)',
       severity: 'Thiếu Hụt Dinh Dưỡng',
-      action: 'Bổ sung dung dịch dinh dưỡng vi lượng Fe-EDDHA và MgSO4 qua hệ thống tưới nhỏ giọt; phun hỗ trợ lá với nồng độ 0.15%.',
+      action: 'Bổ sung dung dịch dinh dưỡng vi lượng Fe-EDDHA và MgSO4 qua hệ thống tưới nhỏ giọt; phun bổ trợ lá với nồng độ 0.15%.',
       spots: [
         { id: 1, label: 'vang_ua', conf: '96.2%', bbox: '[110, 210, 290, 400]', norm: 'X: 0.29, Y: 0.44' },
         { id: 2, label: 'vang_ua', conf: '94.8%', bbox: '[310, 140, 460, 310]', norm: 'X: 0.58, Y: 0.32' }
@@ -145,7 +145,7 @@ export default function App() {
     { id: 12, plant: 'Cây 12', aisle: 'Luống Đông (X=3)', x: 3, y: 3, disease: 'Khỏe Mạnh', code: 0, conf: '99.5%', status: 'healthy', chemical: 'Không phun (0L)', nozzle: 'Vòi 12 (Tắt)', img: '/demo/strawberry_ripe.jpg' },
   ];
 
-  const activeCell = selectedCell || greenhouseCells[7]; // mặc định ô số 8 (đốm trắng)
+  const activeCell = selectedCell || greenhouseCells[7]; // Mặc định ô số 8 (đốm trắng)
 
   const handleRunAI = () => {
     setIsAnalyzing(true);
